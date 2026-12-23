@@ -1,12 +1,12 @@
-FocusMirror, Chrome Web Store listing draft, v0.1.0
+Veronica, Chrome Web Store listing draft, v0.1.0
 
-Name: FocusMirror
+Name: Veronica
 
 Short description (132 chars max):
 A pause before distracting sites. Breathe first, then choose, with daily limits and focus sessions that sync across Chrome.
 
 Detailed description:
-FocusMirror puts a pause between you and the sites that pull you in.
+Veronica puts a pause between you and the sites that pull you in.
 
 When you open a site on your list, you get a breathing countdown first. Most urges pass in under a minute. If you still want in after the pause, you go in. If you are in a focus session, or you have used your daily budget for that site, it stays closed.
 
@@ -18,7 +18,7 @@ Features:
 - Rules sync across your Chrome browsers through your Google account
 - No account, no analytics, no data leaves your browser except Chrome's own rule sync
 
-FocusMirror is the browser piece of a cross device system. The same rules format will drive iPhone and Mac apps, so a budget you set once counts everywhere.
+Veronica is the browser piece of a cross device system. The same rules format will drive iPhone and Mac apps, so a budget you set once counts everywhere.
 
 Category: Productivity
 Language: English
