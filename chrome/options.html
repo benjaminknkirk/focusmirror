@@ -23,6 +23,21 @@
     </label>
     <p class="tiny">Example: instagram.com=20</p>
 
+    <h2 class="section">YouTube, surgical blocks</h2>
+    <p class="sub">Hide the distracting parts, keep the video. These apply on youtube.com only.</p>
+    <label class="check"><input type="checkbox" id="ytSidebar"> Hide suggested videos column on watch pages</label>
+    <label class="check"><input type="checkbox" id="ytShorts"> Hide Shorts shelves and links</label>
+    <label class="check"><input type="checkbox" id="ytComments"> Hide comments</label>
+    <label class="check"><input type="checkbox" id="ytHomeFeed"> Hide the home page feed</label>
+    <label class="check"><input type="checkbox" id="ytEndScreens"> Hide end screen video walls</label>
+
+    <h2 class="section">Custom hides, any site</h2>
+    <p class="sub">One line per rule: domain, then the page elements to hide, separated by commas. Advanced: these are CSS selectors.</p>
+    <label>Custom hides
+      <textarea id="customHides" rows="4" spellcheck="false"></textarea>
+    </label>
+    <p class="tiny">Example: instagram.com: .feed, .stories</p>
+
     <div class="row">
       <button id="save" class="btn primary">Save rules</button>
       <span id="saved" class="saved"></span>
