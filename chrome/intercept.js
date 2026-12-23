@@ -22,7 +22,7 @@ chrome.runtime.sendMessage({ type: "getState" }, (state) => {
   if (mode === "blocked") {
     document.getElementById("headline").firstChild.textContent = "Not right now. ";
     subEl.textContent = state && state.rules.focusUntil && state.rules.focusUntil > Date.now()
-      ? "A focus session is running. This site stays closed until it ends."
+      ? "Training Wheels is on. This site stays closed until it ends."
       : "You have used your daily budget for this site (" + usedMin + " min). It reopens tomorrow.";
     countEl.textContent = "x";
     breathEl.textContent = "Let it pass";
