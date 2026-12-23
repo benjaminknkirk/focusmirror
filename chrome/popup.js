@@ -30,10 +30,10 @@ function render(state) {
   const endBtn = document.getElementById("endFocus");
   if (rules.focusUntil && rules.focusUntil > Date.now()) {
     const mins = Math.ceil((rules.focusUntil - Date.now()) / 60000);
-    status.textContent = "Focus session: " + mins + " min left. Listed sites are hard blocked.";
+    status.textContent = "Training Wheels: " + mins + " min left. Listed sites are hard blocked.";
     endBtn.style.display = "";
   } else {
-    status.textContent = "No focus session running";
+    status.textContent = "No Training Wheels session running";
     endBtn.style.display = "none";
   }
 }
