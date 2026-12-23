@@ -20,7 +20,7 @@ jobs:
       - name: Zip extension (manifest.json at the root, as the Web Store requires)
         run: |
           cd chrome
-          zip -r ../focusmirror-chrome-${{ github.ref_name }}.zip manifest.json background.js intercept.html intercept.js popup.html popup.js options.html options.js style.css version.json icons
+          zip -r ../focusmirror-chrome-${{ github.ref_name }}.zip manifest.json background.js content.js intercept.html intercept.js popup.html popup.js options.html options.js style.css version.json icons
       - uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/')
         with:
