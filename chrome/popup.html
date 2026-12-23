@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FocusMirror</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="popup">
+  <div class="wordmark">FocusMirror</div>
+  <div id="updateBanner" class="update-banner" style="display:none"></div>
+  <label class="switch-row">
+    <span>Protection on</span>
+    <input type="checkbox" id="enabledToggle">
+  </label>
+
+  <div id="focusBox" class="focus-box">
+    <div id="focusStatus" class="focus-status">No focus session running</div>
+    <div class="row">
+      <button class="btn small" data-focus="25">25 min</button>
+      <button class="btn small" data-focus="60">60 min</button>
+      <button class="btn small" data-focus="90">90 min</button>
+      <button class="btn small ghost" id="endFocus" style="display:none">End</button>
+    </div>
+  </div>
+
+  <h2>Today</h2>
+  <div id="usageList" class="usage-list"></div>
+
+  <div class="row">
+    <button id="addCurrent" class="btn ghost">Add this site</button>
+    <button id="openOptions" class="btn ghost">All settings</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
