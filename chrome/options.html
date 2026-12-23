@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FocusMirror settings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="options">
+  <main class="card wide">
+    <div class="wordmark">FocusMirror</div>
+    <h1>Settings</h1>
+    <p class="sub">These rules sync across your Chrome browsers through your Google account. The same rule format will drive the iPhone and Mac apps.</p>
+
+    <label>Pause length (seconds)
+      <input type="number" id="pauseSeconds" min="0" max="120">
+    </label>
+    <label>Default daily budget (minutes per site)
+      <input type="number" id="defaultDailyMinutes" min="1" max="600">
+    </label>
+
+    <label>Sites, one per line. Add =minutes to set a different budget for that site.
+      <textarea id="sites" rows="10" spellcheck="false"></textarea>
+    </label>
+    <p class="tiny">Example: instagram.com=20</p>
+
+    <div class="row">
+      <button id="save" class="btn primary">Save rules</button>
+      <span id="saved" class="saved"></span>
+    </div>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>
