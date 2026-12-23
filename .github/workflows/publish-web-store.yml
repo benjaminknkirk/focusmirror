@@ -20,7 +20,7 @@ jobs:
       - name: Zip extension
         run: |
           cd chrome
-          zip -r ../extension.zip manifest.json background.js intercept.html intercept.js popup.html popup.js options.html options.js style.css version.json icons
+          zip -r ../extension.zip manifest.json background.js content.js intercept.html intercept.js popup.html popup.js options.html options.js style.css version.json icons
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
