@@ -47,3 +47,6 @@ body.intercept, body.options { background: var(--bg); min-height: 100vh; display
 body.options label { display: block; font-weight: 600; font-size: 13.5px; margin: 16px 0 0; }
 body.options input, body.options textarea { display: block; width: 100%; margin-top: 6px; padding: 9px; border: 1px solid var(--line); border-radius: 8px; font: inherit; font-weight: 400; }
 .saved { color: #1c7a3d; font-size: 13px; align-self: center; }
+body.options h2.section { font-size: 16px; margin: 26px 0 4px; color: var(--navy); }
+body.options label.check { font-weight: 400; display: flex; gap: 8px; align-items: center; margin-top: 10px; }
+body.options label.check input { width: auto; margin: 0; }
