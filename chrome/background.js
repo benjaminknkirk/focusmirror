@@ -18,12 +18,20 @@ const DEFAULT_RULES = {
     { id: "facebook.com", domain: "facebook.com", dailyMinutes: 30 }
   ],
   focusUntil: null,
-  schedules: []
+  schedules: [],
+  siteFeatures: {
+    youtube: { hideSidebar: true, hideShorts: true, hideComments: false, hideHomeFeed: false, hideEndScreens: true }
+  },
+  customHides: []
 };
 
 async function getRules() {
   const { rules } = await chrome.storage.sync.get("rules");
-  return rules || DEFAULT_RULES;
+  if (!rules) return DEFAULT_RULES;
+  // Fill in fields added in later versions so old saved rules keep working.
+  return Object.assign({}, DEFAULT_RULES, rules, {
+    siteFeatures: Object.assign({}, DEFAULT_RULES.siteFeatures, rules.siteFeatures || {})
+  });
 }
 
 async function getUsage() {
