@@ -1,0 +1,38 @@
+name: Publish to Chrome Web Store
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish after upload (true/false)"
+        default: "true"
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python3 scripts/generate_icons.py
+      - name: Zip extension
+        run: |
+          cd chrome
+          zip -r ../extension.zip manifest.json background.js intercept.html intercept.js popup.html popup.js options.html options.js style.css version.json icons
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install -g chrome-webstore-upload-cli
+      - name: Upload to Chrome Web Store
+        run: |
+          chrome-webstore-upload upload --source extension.zip --extension-id "$EXTENSION_ID" --client-id "$GOOGLE_CLIENT_ID" --client-secret "$GOOGLE_CLIENT_SECRET" --refresh-token "$GOOGLE_REFRESH_TOKEN"
+          if [ "${{ inputs.publish }}" = "true" ]; then
+            chrome-webstore-upload publish --extension-id "$EXTENSION_ID" --client-id "$GOOGLE_CLIENT_ID" --client-secret "$GOOGLE_CLIENT_SECRET" --refresh-token "$GOOGLE_REFRESH_TOKEN"
+          fi
+        env:
+          EXTENSION_ID: ${{ secrets.EXTENSION_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
