@@ -1,1 +1,5 @@
-{"notes":"Surgical per-site blocks: hide YouTube suggested column, Shorts, comments, home feed and end screens, plus custom element hides for any site.","releaseUrl":"https://github.com/benjaminknkirk/focusmirror/releases","version":"0.2.0"}
+{
+  "version": "0.2.1",
+  "notes": "Renamed to Veronica. Focus sessions are now called Training Wheels.",
+  "releaseUrl": "https://github.com/benjaminknkirk/focusmirror/releases"
+}
