@@ -1,1 +1,1 @@
-{"version": "0.1.1", "notes": "Update check added. Store installs update themselves; unpacked installs get a banner in the popup.", "releaseUrl": "https://github.com/benjaminknkirk/focusmirror/releases"}
+{"notes":"Surgical per-site blocks: hide YouTube suggested column, Shorts, comments, home feed and end screens, plus custom element hides for any site.","releaseUrl":"https://github.com/benjaminknkirk/focusmirror/releases","version":"0.2.0"}
